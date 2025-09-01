@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First CSS Page</title>
+
+  <!-- CSS goes inside <style> or in a separate .css file -->
+  <style>
+    /* Reset some default browser styles */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    /* Style the header */
+    header {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* Style paragraphs */
+    p {
+      color: #333;
+      line-height: 1.6;
+      padding: 10px;
+    }
+
+    /* Links */
+    a {
+      color: blue;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Add a box (div) */
+    .box {
+      background: white;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Hello CSS Beginner 🎉</h1>
+  </header>
+
+  <div class="box">
+    <p>This is my first paragraph styled with CSS.</p>
+    <p>Visit <a href="#">this link</a> to learn more.</p>
+  </div>
+
+</body>
+</html>
